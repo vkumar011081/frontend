@@ -1,0 +1,12 @@
+<p>form works!</p>
+
+<form (submit)="onSubmit()">
+    <label for="carName">Car Name:</label>
+    <input type="text" [(ngModel)]="car.carName" name="carName"/>
+    <br /><br />
+    <label for="carModel">Car Model:</label>
+    <input type="text" [(ngModel)]="car.carModel" name="carModel"/>
+    <br /><br />
+    <button type="submit" name="submit">Submit</button>
+
+</form>

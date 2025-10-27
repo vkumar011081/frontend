@@ -1,0 +1,14 @@
+<p>list works!</p>
+
+<div>
+    <h2> Car List </h2>
+    @if (cars.length >0) {
+    <ul>
+        <li *ngFor="let car of cars">
+            {{car.carName}} - {{car.carModel}}
+        </li>
+    </ul>
+} @else {
+    <p>No cards available!</p>
+}
+</div>

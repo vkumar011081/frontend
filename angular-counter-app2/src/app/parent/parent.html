@@ -1,0 +1,10 @@
+<div>
+    <h2> Parent Component</h2>
+    <p>Parent Count: {{parentCount}}</p>
+
+    <button (click)="resetCount()">Reset Parent Count</button>
+
+    <app-child [count]="parentCount" 
+        (changeCount)="handleChangeCount($event)">
+    </app-child>
+</div>

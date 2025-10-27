@@ -1,0 +1,30 @@
+<p>-------------Lifecycle Hooks study-------------------</p>
+<div>
+  <app-child [items]="items" [titleChange]="titleChange"></app-child>
+  <input type="text" placeholder="Change title" name="titleChange" [(ngModel)]="titleChange" />
+
+  <p>ngOnInit: {{message}}</p>
+
+  <input type="text" placeholder="Change title" name="titleDoCheck" [(ngModel)]="titleDoCheck" />
+  <p>ngDoCheck: {{titleDoCheck}}</p>
+</div>
+<p>--------------------------------</p>
+
+<p>-------------Sharing data between components-------------------</p>
+
+<div>
+  <!-- <app-form (carAdded)="onCarAdded($event)"></app-form> -->
+  <!-- <app-list [cars]="cars"></app-list> -->
+   <app-form></app-form>
+   <app-list></app-list>
+</div>
+<p>--------------------------------</p>
+
+<p>-------------Pipes and Custom Directives-------------------</p>
+<app-pipes></app-pipes>
+<app-counter></app-counter>
+<app-custom-directive></app-custom-directive>
+<p>--------------------------------</p>
+
+<p>---------department maintenance------</p>
+<app-department-list></app-department-list>

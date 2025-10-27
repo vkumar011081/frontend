@@ -1,0 +1,62 @@
+<p>counter works!</p>
+<p> Count: {{count()}}</p>
+<p> Double Count: {{doubleCount()}}</p>
+<button (click) = "incrementCount()">Increment Counter</button>
+<button (click) = "decrementCount()">Decrement Counter</button>
+
+<h1>Using *ngFor Structural Directive</h1>
+
+<h2>Movie List</h2>
+<ul>
+  <li *ngFor="let movie of movies">
+    {{movie.title}} - Directed by {{movie.director}} ({{movie.year}})
+  </li>
+</ul>
+
+<h2>Fruit List</h2>
+<ul>
+
+    <li *ngFor="let fruit of fruits, let i = index">
+        {{i+1}} - {{fruit}}
+    </li>
+</ul>
+
+<h2>First & Last</h2>
+<p>First Fruit: {{fruits[0]}}</p>
+<p>Last Fruit: {{fruits[fruits.length - 1]}}</p>
+
+<ul>
+
+    <li *ngFor="let fruit of fruits; let isFirst = first; let isLast=last">
+        <strong *ngIf="isFirst"> First: </strong>
+        <strong *ngIf="isLast"> Last: </strong>
+        {{fruit}}
+    </li>
+</ul>
+
+<h2>Odd & Even</h2>
+<ul>
+
+    <li *ngFor="let fruit of fruits; let isFirst = first; let isLast=last; let isEven=even; let isOdd=odd"
+        [ngClass]="{'odd': isOdd, 'even': isEven}">
+        <strong *ngIf="isFirst"> First: </strong>
+        <strong *ngIf="isLast"> Last: </strong>
+        {{fruit}}
+    </li>
+</ul>
+
+<input type="checkbox" [(ngModel)] = "showMe" />
+
+<p *ngIf="showMe">This paragraph is conditionally shown based on the 'showMe' property.</p>
+
+<h1>Using Attribute Directive</h1>
+<h2>ngClass Directive</h2>
+<p [ngClass]="['primary', 'big']">Sample Text</p>
+
+<input type = "checkbox" [(ngModel)] = "applyClass" /> Apply Red
+<p [ngClass]="{'primary': applyClass}">Conditional attribute apply</p>
+
+<h2>ngStyle Directive</h2>
+<p [ngStyle]="{'color': 'blue', 'font-size': '20px'}">Styled Text</p>
+
+

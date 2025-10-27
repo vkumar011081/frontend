@@ -1,0 +1,15 @@
+.odd {
+    background-color: blue;
+}
+
+.even {
+    background-color: green;
+}
+
+.primary {
+    color: red;
+}
+
+.big {
+    font-size: 40px;
+}

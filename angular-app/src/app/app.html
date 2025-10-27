@@ -1,0 +1,16 @@
+<h2>{{title}}</h2>
+<h2>{{fullName}}</h2>
+<h2>{{getFullName()}}</h2>
+<!-- <input type="text" [value]="fullName()" (input)="fullName.set($any($event.target).value)" /> -->
+ <input type="text" [(ngModel)]="fullName" />
+<br/>
+ <img [src] = "imageUrl" [alt]="imageAlt" />
+ <img src= "{{imageUrl}}" alt="This is {{imageAlt}}" />
+ <h2 [innerText]="title"></h2>
+
+ <p [textContent]="user?.name"></p>
+
+ <p>Click Count {{clickCounter}}</p>
+
+ <button (click) = "increaseCounter()"> Click to Add </button>
+ <button (click) = "decreaseCounter()"> Click to Subtract </button>

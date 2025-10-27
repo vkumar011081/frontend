@@ -1,0 +1,31 @@
+<p>pipes works!</p>
+
+<p>Unformatted Date: {{toDate}}</p>
+<p>Formatted Date: {{toDate|date}}</p>
+<p>Medium Date: {{toDate|date: 'medium'}}</p>
+<p>Short Date: {{toDate|date: 'short'}}</p>
+<p>Full Date: {{toDate|date: 'fullDate'}}</p>
+<p>Long Date: {{toDate|date: 'longDate'}}</p>
+
+<h2>Slice Pipe</h2>
+<p>Original Title: {{title}}</p>
+<p>Sliced Title (0-5): {{title | slice:0:5}}</p>
+<p>Sliced Title (6-11): {{title | slice:6:11}}</p>
+
+<h2>Slice Pipe with Array</h2>
+<p>Original Items: {{items}}</p>
+<p>Sliced Items (2-5): {{items | slice:2:5}}</p>
+<ul>
+  <li *ngFor="let item of items | slice:2:5">
+    {{item}}
+  </li>
+</ul>
+
+<h2>Uppercase and Lowercase Pipes</h2>
+<p>Original Title: {{title}}</p>
+<p>Uppercase Title: {{title | uppercase}}</p>
+<p>Lowercase Title: {{title | lowercase}}</p>
+
+<h2>Currency Pipe</h2>
+<p>Price in USD: {{price | currency:'USD'}}</p>
+<p>Price in EUR: {{price | currency:'EUR'}}</p>
